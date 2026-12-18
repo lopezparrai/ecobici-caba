@@ -117,4 +117,4 @@ Python, pandas, GeoPandas (unión espacial de estaciones y barrios), matplotlib,
 
 ## Autor
 
-Ignacio López Parra, Data Analyst.
+Ignacio Lopez Parra, Data Analyst.
