@@ -1,0 +1,8 @@
+problema,filas,proporcion
+"edad no válida en total (se deja vacía, no se descarta)",119,0.0006176235506607015
+edad mayor a 90,97,0.0005034410454965382
+"edad escrita con separador de miles (por ejemplo '1,826')",17,8.823193580867165e-05
+edad entre 0 y 15,4,2.0760455484393327e-05
+edad negativa,1,5.190113871098332e-06
+fecha de alta ilegible (se descarta),0,0.0
+id de usuario duplicado (se descarta),0,0.0
